@@ -4,3 +4,10 @@ _build/
 .DS_Store
 *.tmp
 .~lock.*
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
