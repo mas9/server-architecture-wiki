@@ -1,0 +1,6 @@
+_source/
+_build/
+*.plain.html
+.DS_Store
+*.tmp
+.~lock.*
